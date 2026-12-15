@@ -1,0 +1,11 @@
+youtube_id,speaker,official_timecoded_transcript,claim_only,context_preserving,claim_only_manual_score,context_manual_score,tradeoff
+jvqFAi7vkBc,Sam Altman,https://lexfridman.com/sam-altman-2-transcript/,00:35:28–00:36:04,00:35:28–00:36:33,3,4,Preserves warning that object reappearance does not establish internal 3D representation.
+ugvHCXCOmm4,Dario Amodei,https://lexfridman.com/dario-amodei-transcript/,00:07:17–00:07:45,00:07:10–00:07:45,3,4,Names the scaling question before the analogy.
+-HzgcbRXUK8,Demis Hassabis,https://lexfridman.com/demis-hassabis-2-transcript/,00:18:06–00:18:50,00:17:27–00:18:50,3,4,Defines the earlier embodiment assumption and keeps the concrete glass example.
+vif8NQcjVf0,Jensen Huang,https://lexfridman.com/jensen-huang-transcript/,00:38:51–00:39:04,00:37:59–00:39:04,4,4,Short cut already distinguishes machine and token prices; longer version gives power and design context.
+9V6tWC4CdFQ,Sundar Pichai,https://lexfridman.com/sundar-pichai-transcript/,01:09:32–01:10:02,01:09:23–01:10:08,4,4,Short cut makes sense; longer cut retains replacement question and web-link follow-up.
+5t1vTLU7s40,Yann LeCun,https://lexfridman.com/yann-lecun-3-transcript/,01:07:18–01:07:31,01:06:29–01:07:31,2,4,Adds error drift setup and explicit independence assumption.
+aR20FWCCjAs,Ilya Sutskever,https://www.dwarkesh.com/p/ilya-sutskever-2,00:01:00–00:01:30,00:00:48–00:01:30,3,4,Host claim and disagreement clarify investment versus economic impact.
+lXUZvyajciY,Andrej Karpathy,https://www.dwarkesh.com/p/andrej-karpathy,00:27:18–00:28:04,00:26:43–00:28:04,3,4,Resolves reference to nanochat and the distinction between teachability and a new discovery.
+Nlkk3glap_U,Dario Amodei,https://www.dwarkesh.com/p/dario-amodei,00:09:02–00:09:31,00:08:58–00:09:31,3,4,Keeps the hypothetical premise about replacing next-token prediction.
+oFfVt3S51T4,Cursor team,https://lexfridman.com/cursor-team-transcript/,00:15:53–00:16:35,00:15:53–00:16:54,3,4,Delivers both promised ideas rather than ending after autocomplete.

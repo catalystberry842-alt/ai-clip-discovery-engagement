@@ -1,0 +1,18 @@
+# Independent baseline versus skill-directed selection: draft transcript evaluation
+
+Brief for each of 10 identical episode inputs: Recommend one short AI clip for X, with original start/end and why. One independent agent worked from official timecoded transcripts without the skill. The guided choices below use the draft skill's hook/context/payoff technique and checked publisher anchors. The two arms may choose different topics within the same interview. This is exploratory, non-blind and transcript-only; score cannot establish frame accuracy, actual delivery, subtitle readability, precise audio edits, X reach or engagement lift. The separate boundary ablation holds the underlying moment constant.
+
+| Speaker | Baseline cut and angle | Skill-directed cut and angle | Tradeoff observed |
+|---|---|---|---|
+| Altman | 45:06–45:59; blunt GPT-4 assessment relative to future capability | 35:28–36:33; what object reappearance does and doesn't tell us about the model | Baseline lead is punchier. Guided cut has a visible technical premise and preserves the crucial caveat. |
+| Amodei (Lex) | 06:03–07:10; obstacles and inductive case for scaling | 07:10–07:45; three scaling ingredients explained through an analogy | Guided cut is denser, but the earlier cut is better if the aim is an explicit distinction between evidence and guarantee. |
+| Hassabis | 31:28–32:10; AlphaEvolve and evolutionary search | 17:27–18:50; whether observation of physics requires embodiment | Baseline is easier to caption and shorter; guided version surfaces a deeper disagreement with more setup. |
+| Huang | 25:59–26:50; pretraining and reasoning-time compute | 38:51–39:04; token cost vs hardware price | Guided line is a useful short economic distinction. Baseline offers more explanatory depth. |
+| Pichai | 1:03:39–1:04:25; AI Mode contextual layer and link fan-out | 1:09:23–1:10:08; the replacement question and the web-link follow-up | Guided variant is framed around a specific question likely to be debated, rather than product recap. |
+| LeCun | 1:17:18–1:18:31; optimize a representation before decoding | 1:06:29–1:07:31; error drift under an independence assumption | Both are technical; guided version supplies the condition that an aggressive cut could lose. |
+| Sutskever | 06:08–07:39; two competitive programming students show differences in transfer | 00:48–01:30; distinguish spending headlines from future economic impact | Baseline has the more concrete analogy, guided is shorter and records the question that makes the disagreement coherent. |
+| Karpathy | 00:58–01:44; intern analogy for the missing agent capabilities | 26:43–28:04; explains what nanochat teaches without claiming a new pipeline | Baseline is broader and punchier; guided gives practitioners a reproducible technical angle. |
+| Amodei (Dwarkesh) | 03:01–04:06; training loss can be easier to predict than a given capability | 08:58–09:31; hypothetical alternative to next-token prediction | Guided is concise and preserves its hypothetical premise. Baseline is a concrete reusable explanation and can be preferable. |
+| Cursor team | 17:54–18:42; the Tab key and removing keystrokes that do not express intent | 15:53–16:54; predictive editing and instruction-to-code both resolve | Baseline's single action is a strong hook. Guided preserves a two-part explanation; cut after part two. |
+
+Official transcripts and source IDs are in heldout.csv. The selected ranges are timestamp anchors, not a frame-adjudicated edit list. Assess actual media and rights before using these clips. No uniform improvement is claimed. The comparisons give concrete counterexamples where ordinary baseline searching already identifies a sharper standalone hook.

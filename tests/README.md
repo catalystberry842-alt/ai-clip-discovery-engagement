@@ -1,0 +1,3 @@
+# Validation protocol
+
+Select ten long-form source videos held out from all corpus sources, across topics, source formats and speaker sizes. Keep episode inputs and requested outputs identical. Generate baseline recommendations without this skill and skill-assisted recommendations independently, then score pairs blind when feasible. Grade hook, timestamp error, standalone clarity, relevance, novelty, information density, discussion value and edit integrity. Record verified original ranges, rights and failure cases. Report a transcript-only test as transcript-only. Real-world posting outcomes are separate and require actual published data. Do not claim lift from editorial review alone.

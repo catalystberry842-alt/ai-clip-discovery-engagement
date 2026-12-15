@@ -1,0 +1,5 @@
+# Ten-source transcript-only boundary pilot
+
+Ten episodes with official YouTube references and publisher-timestamped transcripts were held out of the X training corpus. On the same moment in each episode an editor compared a claim-first window to a context-preserving window using adjacent published timestamp anchors. Four binary checks: topic/setup, reason/example, qualification/fidelity, and complete exit. The same evaluator created and scored both versions; this was not blind and is not the requested independent full no-skill vs skill test. It did not verify audiovisual frame boundaries, predict outcomes, or test engagement. These clips were not published.
+
+Eight scored higher and two tied under this context rubric (31/40 vs 40/40). The context windows became longer, a tradeoff this rubric can favor. The Jensen and Sundar examples make the practical point: preserve a caveat or actual payoff, not extra seconds for their own sake. A full evaluation must run independent recommendation arms with the exact same input, record hook/current relevance/novelty/density/discussion/edit integrity and check media as well as text.

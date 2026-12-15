@@ -1,0 +1,27 @@
+# Publisher-audio cross-checks on held-out episode examples
+
+These are checks of the existing transcript-only boundary pilot, not a new independently generated paired test. Published podcast MP3s were accessed from the creators' episode pages. Short local samples were decoded with FFmpeg and machine-transcribed; the result below is an approximate content alignment. Neither visual fidelity nor audio quality has been judged, and the MP3 timecodes must not be copied into YouTube edits. No media or third-party transcript is included here.
+
+| Held-out episode | Check | Published video / transcript anchors | Corresponding sampled publisher MP3 clock |
+|---|---|---|---|
+| [Lex #419, Sam Altman](https://lexfridman.com/sam-altman-2/) | The short version gives the object-continuity example but cuts before Lex's premise and Altman's caveat. The longer version covers Altman's distinction between behavior and evidence of internal 3D representation, and stops before the next question. | [Published transcript](https://lexfridman.com/sam-altman-2-transcript/): start 35:28; shorter exit 36:04; longer exit 36:33. | Story ~42:14; next host turn ~42:51; caveat complete ~43:19. An ad/intro discrepancy of roughly 6:46 by this point, not verified as constant. |
+| [Lex #452, Dario Amodei](https://lexfridman.com/dario-amodei/) | The analogical explanation is intact at the next-question boundary. Starting a few seconds earlier says what the three dials actually are; a clip starting on the answer should not claim a proven law or guarantee. | [Published transcript](https://lexfridman.com/dario-amodei-transcript/): host's setup 7:10; guest response around 7:17; next question 7:45. | Setup ~14:16; reply begins ~14:22; following question ~14:51. Offset here is also about +6:46; do not assume it remains constant. |
+
+**Selection implication:** An official podcast enclosure is not sufficient to verify a video cut. Validate opening and exit in the *specific* asset. If a viewer can choose among published editions, preserve separate locators and make the intended clock explicit. Neither alignment changes the original 31/40 vs 40/40 transcript-based pilot scores, and neither provides evidence of audience engagement.
+
+## Additional checks: different offsets by edition
+
+| Held-out episode | Published transcript anchors | Corresponding publisher MP3 excerpts (approximate) |
+|---|---|---|
+| [Lex #471, Demis Hassabis](https://lexfridman.com/demis-hassabis-2/) | [Official transcript](https://lexfridman.com/demis-hassabis-2-transcript/), 17:27 setup, shorter 18:06 entry, 18:50 candidate exit. | Lex supplies a lead-in at ~23:46; the longer transcript cut starts with Hassabis’s response at ~24:02. The glass example follows ~24:10–24:20; the shorter cut starts with his surprise at passive observation at ~24:41, not the example. The next topic begins around ~25:23–25:26. The matching starts are about +6:35 here, compared with +6:46 at the two earlier interviews. |
+| [Lex #447, Cursor team](https://lexfridman.com/cursor-team/) | [Official transcript](https://lexfridman.com/cursor-team-transcript/), 15:53 setup, short exit 16:35, longer exit 16:54. | At ~24:21 the speaker promises two functions, at ~24:59 finishes the autocomplete example, and at ~25:01 starts introducing instructions-to-code; the second payoff arrives ~25:10–25:12. The longer option covers both promises and ends before the next thread around ~25:21. The opening offset is +8:28 here. The short cut should be reframed as a single-feature excerpt if used. |
+
+Checks use official podcast editions and machine-decoded speech samples, not original-video frame alignment or measured viewer response. These examples remain excluded from the discovery corpus.
+
+| Further held-out episode | Published transcript anchors | Corresponding publisher MP3 excerpts (approximate) |
+|---|---|---|
+| [Lex, Jensen Huang](https://lexfridman.com/jensen-huang/) | [Official transcript](https://lexfridman.com/jensen-huang-transcript/), 37:59 / 38:51 starts, 39:04 exit. | ~43:59 discusses power and co-design; ~44:53 contrasts higher machine price and lower token cost; host starts next power question ~45:06. The short cut delivers a complete idea, and the extended cut adds mechanism at the cost of time. |
+| [Lex, Sundar Pichai](https://lexfridman.com/sundar-pichai/) | [Official transcript](https://lexfridman.com/sundar-pichai-transcript/), 1:09:23 / 1:09:32 starts, 1:10:02 / 1:10:08 exits. | Host's replacement question starts around 1:15:00; answer around 1:15:10; links follow-up 1:15:39 and response completes ~1:15:46. The short cut explains the product plan; the longer one distinguishes the separate option from replacing outbound links. The policy discussed is historical, not a claim about the current product. |
+| [Lex, Yann LeCun](https://lexfridman.com/yann-lecun-3/) | [Official transcript](https://lexfridman.com/yann-lecun-3-transcript/), 1:06:29 / 1:07:18 starts, 1:07:31 exit. | At 1:13:22 a token-level error setup begins; independence is stated around 1:13:38–1:13:53; the shorter draft starts around 1:14:09 after that qualification. Next question around 1:14:24–26. Do not present the conclusion as unconditional. If selecting 13 seconds cannot retain the condition, pick a different moment. |
+
+Seven of ten held-out examples now have publisher podcast-audio content checks. Independently generated recommendation arms, matched video-frame in/out and outcomes still have not been verified.
