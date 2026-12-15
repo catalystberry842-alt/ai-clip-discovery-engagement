@@ -1,0 +1,5 @@
+# Performance feedback
+
+When the user supplies an exact published X post and its time, track public outcomes only in scope: 1h, 6h, 24h, 48h and 7d from publication. Record actual observation time and post age, missing fields, metric source, paid or known distribution context and original rubric scores/version frozen before results. Use the same observation windows for comparisons; if you missed one, log it as missing, not an estimate. Distinguish post views from video plays. Record the exact source asset and clock, publishing route (native X, authorized render, or source link) and caption variant. Do not attribute a route’s distribution difference to the creative alone. Do not schedule a check without a real post and scope to track it.
+
+After a sufficient set, compare rank/criteria against outcomes by age, audience size, topic, format and promotion with held-out examples. Keep old weights, report outliers and uncertainty, and log any changes. View count alone does not measure quality, causation or probability.
