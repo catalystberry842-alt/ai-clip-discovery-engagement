@@ -1,0 +1,5 @@
+# Recommendation fields
+
+Return for each candidate: title; speaker; original YouTube title and URL; verified start and end (absolute seconds and readable timecode); duration; exact opening and closing short statements or unavailable; transcript status; topic; nine component scores and total; assessment confidence; why; key drivers; likely reactions labeled as predictions; observed feedback with source if available; discussion points; required context; editing choices; matching successful study IDs with a specific similarity; sentence-case X caption; rights/attribution status; preferred publishing route with its verification status; fallback if blocked. Specify the clock for each edition. If native X is unconfirmed, include the timestamped original link as fallback.
+
+Do not republish third-party clip transcripts in the public corpus without permission or an appropriate license. Provide public source/transcript locators, brief checked excerpts when permitted and concise paraphrases instead. A full transcript can be included for user-owned, licensed or otherwise permitted material and labeled as such. Do not conflate publicly viewable with public-domain.
