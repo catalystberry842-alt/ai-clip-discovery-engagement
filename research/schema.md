@@ -1,0 +1,5 @@
+# Dataset conventions
+
+The two CSVs share a header. Blank means unavailable or not applicable; populate missing_reason when a field changes the interpretation. Snapshot timestamp is UTC RFC 3339 with metric source. Use numeric seconds for timestamp columns, and mark original_bounds_verified as yes only after cross-checking original and X excerpt. Published date and snapshot time are distinct. Track spoken and visual columns separately where possible; initial windows not played are not observed.
+
+review_state: lead, media_counter_verified, content_verified, analyzed. “Analyzed” requires engagement snapshot and direct review of first 1/3/5/10 seconds (not applicable if shorter), middle and finish, origin cross-check or explicit original-source gap, observed editing, and a distinct predicted driver note. Include media/audiovisual/transcript method. A published database may include public source links, noninfringing annotations and brief excerpt or locator only. No wholesale publication of copyrighted transcripts, captions or comment text.

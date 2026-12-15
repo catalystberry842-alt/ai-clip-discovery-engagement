@@ -1,0 +1,67 @@
+{
+  "high_view": {
+    "reviewed": 122,
+    "distinct_posting_accounts": 63,
+    "post_views_bands": {
+      "100K–500K": 52,
+      "50K–100K": 19,
+      "500K–1M": 24,
+      "1M–5M": 20,
+      "5M+": 7
+    },
+    "duration_bands": {
+      "15–30s": 12,
+      "60–90s": 41,
+      "30–45s": 17,
+      "45–60s": 11,
+      "120s+": 26,
+      "90–120s": 14,
+      "<15s": 1
+    },
+    "with_original_youtube_locator": 61,
+    "with_observed_reactions_notes": 15,
+    "with_separate_video_plays": 0,
+    "original_bounds_status": {
+      "no": 122
+    }
+  },
+  "lower_view": {
+    "reviewed": 82,
+    "distinct_posting_accounts": 28,
+    "post_views_bands": {
+      "<50K": 80,
+      "unlabeled": 2
+    },
+    "duration_bands": {
+      "45–60s": 16,
+      "60–90s": 27,
+      "90–120s": 8,
+      "15–30s": 8,
+      "<15s": 3,
+      "120s+": 7,
+      "30–45s": 13
+    },
+    "with_original_youtube_locator": 53,
+    "with_observed_reactions_notes": 3,
+    "with_separate_video_plays": 0,
+    "original_bounds_status": {
+      "no": 81,
+      "non-contiguous X-edition audio anchors": 1
+    }
+  },
+  "provisional_matched_control_rows": 14,
+  "distinct_match_groups": 10,
+  "lower_view_rows_per_match_group": {
+    "allin-2026-10-09-opinion": 1,
+    "semafor-compute": 1,
+    "semafor-gerstner": 1,
+    "semafor-altman": 1,
+    "no-priors-audiograms": 2,
+    "dwarkesh-zuckerberg-2025": 4,
+    "dwarkesh-kroeber-2025": 1,
+    "deepmind-robotics-plugin-launch": 1,
+    "rohanpaul-scottwu-tomorrowx": 1,
+    "senra-wu-2026": 1
+  },
+  "limit": "Convenience sample. Descriptive counts only; no age or reach adjustment, retention or causal estimates."
+}
